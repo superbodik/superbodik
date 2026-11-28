@@ -68,7 +68,9 @@
 
 ## Projects
 
-- **[slahManager](https://github.com/superbodik/slahManager)** — Windows 11 optimizer for gamers, C# + WPF
+- **[slahManager](https://github.com/superbodik/slahManager)** — Windows 11 optimizer for gamers, C# + WPF · [slahmanager.pp.ua](https://slahmanager.pp.ua)
+- **[PowerNode](https://github.com/superbodik/PowerNode)** — self-hosted multi-node panel for game servers and bots: Go, React, node daemon · [powernode.pp.ua](https://powernode.pp.ua)
+- **[firerust](https://github.com/superbodik/firerust)** — lightweight web browser engine written from scratch in Rust
 - **[EIDOS Engine](https://github.com/superbodik/projectEIDOS)** — voxel evolution sandbox engine in pure C++: from the Stone Age to space
 - **[crc-code](https://github.com/superbodik/crc-code)** — GPU-native code editor: Rust core, tree-sitter, wgpu renderer, no web view
 - **[NeiRo-life](https://github.com/superbodik/NeiRo-life)** — open world where creatures evolve with neural networks (Python, Pygame)
